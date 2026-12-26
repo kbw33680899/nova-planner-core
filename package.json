@@ -1,0 +1,1 @@
+{"name":"nova-planner-core","version":"0.57.0","private":true,"type":"module","engines":{"node":">=24"},"scripts":{"test":"node --test demo/test/*.test.mjs"}}
